@@ -19,10 +19,10 @@ From campaign distribution and worker orchestration to Python, VBA and VBScript 
 ## Selected builds
 
 <div align="center">
-<a href="https://github.com/HarshavardhanKurtkoti/orbit"><img width="48%" src="assets/project-01.svg" alt="Orbit — task and workspace management"/></a>
-<a href="https://www.harshakurtkoti.in/projects/mnemora/"><img width="48%" src="assets/project-02.svg" alt="Mnemora — retrieval, memory and citations"/></a>
-<a href="https://www.harshakurtkoti.in/projects/rag-observability/"><img width="48%" src="assets/project-03.svg" alt="RAG Observability — trace diagnostics"/></a>
-<a href="https://github.com/HarshavardhanKurtkoti/ChaCha-Chaudari"><img width="48%" src="assets/project-04.svg" alt="SmartGanga — conversational AI"/></a>
+<a href="https://orbit.harshakurtkoti.in/"><img width="48%" src="assets/project-01.svg" alt="Orbit — task and workspace management"/></a>
+<a href="https://mnemora.harshakurtkoti.in/"><img width="48%" src="assets/project-02.svg" alt="Mnemora — retrieval, memory and citations"/></a>
+<a href="https://rag-montoring-tool.onrender.com/"><img width="48%" src="assets/project-03.svg" alt="RAG Observability — trace diagnostics"/></a>
+<a href="https://cha-cha-chaudari.harshakurtkoti.in/"><img width="48%" src="assets/project-04.svg" alt="SmartGanga — conversational AI"/></a>
 </div>
 
 [Orbit live demo](https://orbit.harshakurtkoti.in/) · [Mnemora source](https://github.com/HarshavardhanKurtkoti/Mnemora) · [RAG source](https://github.com/HarshavardhanKurtkoti/rag-montoring-tool) · [Explore all projects](https://www.harshakurtkoti.in/)
