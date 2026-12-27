@@ -21,15 +21,15 @@ From campaign distribution and worker orchestration to Python, VBA and VBScript 
 <div align="center">
 <a href="https://orbit.harshakurtkoti.in/"><img width="48%" src="assets/project-01.svg" alt="Orbit — task and workspace management"/></a>
 <a href="https://mnemora.harshakurtkoti.in/"><img width="48%" src="assets/project-02.svg" alt="Mnemora — retrieval, memory and citations"/></a>
-<a href="https://rag-montoring-tool.onrender.com/"><img width="48%" src="assets/project-03.svg" alt="RAG Observability — trace diagnostics"/></a>
+<a href="https://monitor.mnemora.harshakurtkoti.in/"><img width="48%" src="assets/project-03.svg" alt="RAG Observability — trace diagnostics"/></a>
 <a href="https://cha-cha-chaudari.harshakurtkoti.in/"><img width="48%" src="assets/project-04.svg" alt="SmartGanga — conversational AI"/></a>
 </div>
 
-[Orbit live demo](https://orbit.harshakurtkoti.in/) · [Mnemora source](https://github.com/HarshavardhanKurtkoti/Mnemora) · [RAG source](https://github.com/HarshavardhanKurtkoti/rag-montoring-tool) · [Explore all projects](https://www.harshakurtkoti.in/)
+[Orbit live demo](https://orbit.harshakurtkoti.in/) · [Mnemora live demo](https://mnemora.harshakurtkoti.in/) · [RAG Observability live demo](https://monitor.mnemora.harshakurtkoti.in/) · [MotionDesk live demo](https://motiondesk.harshakurtkoti.in/) · [Explore all projects](https://www.harshakurtkoti.in/)
+
+Source repositories are being prepared for public review; the live demos and case studies above are available independently.
 
 ## The footprint
-
-![Contribution and repository totals](harsha-stats.svg)
 
 [![Contribution calendar](assets/contributions.svg)](https://github.com/HarshavardhanKurtkoti#js-contribution-activity)
 
